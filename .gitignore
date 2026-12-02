@@ -1,0 +1,21 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Netlify state (never commit .netlify/state.json)
+.netlify/
+
+# Environment variables
+.env
+.env.*
+
+# Local reference & showcase video files (kept locally for LinkedIn upload)
+*.mp4
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
