@@ -539,8 +539,8 @@ export default function ScrollytellingShowcase() {
           <ChevronRight className="w-5 h-5" />
         </button>
 
-        <div className="relative z-30 max-w-[1300px] mx-auto w-full px-6 sm:px-16 py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          <div className="lg:col-span-5 space-y-5">
+        <div className="relative max-w-[1300px] mx-auto w-full px-6 sm:px-16 py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="relative z-30 lg:col-span-5 space-y-5">
             <p className="font-mono text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.2em] text-[#2B2118]/80">
               {activeSlide.eyebrow}
             </p>
@@ -576,9 +576,9 @@ export default function ScrollytellingShowcase() {
             </div>
           </div>
 
-          {/* Right Inset Rounded Ingredient Garnish Card (Matches top-right rounded photo card in frame_150!) */}
-          <div className="lg:col-span-7 hidden lg:flex justify-end items-start">
-            <div className="relative w-full max-w-[360px] xl:max-w-[400px] rounded-2xl overflow-hidden shadow-2xl border-4 border-[#FAF5EC]/40 bg-[#FAF5EC] -mt-24 mr-6">
+          {/* Right Inset Rounded Ingredient Garnish Card (Sits behind floating bun z-20, matching frame_150!) */}
+          <div className="relative z-10 lg:col-span-7 hidden lg:flex justify-end items-start">
+            <div className="relative w-full max-w-[350px] xl:max-w-[390px] rounded-2xl overflow-hidden shadow-2xl border-4 border-[#FAF5EC]/40 bg-[#FAF5EC] -mt-44 mr-2">
               <img
                 src={activeSlide.image}
                 onError={(e) => {
@@ -601,8 +601,8 @@ export default function ScrollytellingShowcase() {
           SECTION 6: TEXTURE — "CRUNCH TO FINISH" (Matches frame_150 - frame_165)
       ===================================================================== */}
       <section className="relative min-h-[92vh] w-full bg-[#F3ECE0] text-[#2B2118] flex items-center overflow-hidden border-t border-[#2B2118]/10">
-        <div className="relative z-30 max-w-[1380px] mx-auto w-full px-4 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div className="lg:col-span-5 space-y-5">
+        <div className="relative max-w-[1380px] mx-auto w-full px-4 sm:px-8 py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div className="relative z-30 lg:col-span-5 space-y-5">
             <p className="font-mono text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.22em] text-[#5C4938]">
               ARTISAN TEXTURE
             </p>
@@ -616,9 +616,9 @@ export default function ScrollytellingShowcase() {
             </p>
           </div>
 
-          {/* Inset Secondary Rounded Culinary Card (Matches right card in frame_150 & frame_165!) */}
-          <div className="lg:col-span-7 flex justify-end">
-            <div className="w-full max-w-[390px] rounded-2xl overflow-hidden shadow-xl border border-[#2B2118]/10 bg-white lg:mr-6">
+          {/* Inset Secondary Rounded Culinary Card (Sits behind floating bun z-20, matching frame_150 & frame_165!) */}
+          <div className="relative z-10 lg:col-span-7 flex justify-end lg:-mt-28">
+            <div className="w-full max-w-[380px] rounded-2xl overflow-hidden shadow-xl border border-[#2B2118]/10 bg-white lg:mr-4">
               <img
                 src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85"
                 onError={(e) => {
